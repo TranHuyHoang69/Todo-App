@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "816074347639",
+    "project_id": "todosapp-452a0",
+    "storage_bucket": "todosapp-452a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816074347639:android:357f554e4e1ca5ac2fe272",
+        "android_client_info": {
+          "package_name": "com.example.room_navigation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcsBG90JN_FmpT8OQaAcuHUvsz8Hk7NyE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
